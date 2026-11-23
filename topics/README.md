@@ -1,0 +1,15 @@
+# 专题索引
+
+按手稿相关主题建立七个学习入口。专题不是现成答案；每个入口只预先给出“为什么学、必须推什么、必须能解释什么、怎么验证”。
+
+1. [01 一维能带 / Bloch / 紧束缚](01-bands-bloch-tight-binding.md)
+2. [02 Berry 与几何相位](02-berry-geometric-phase.md)
+3. [03 SSH 模型](03-ssh.md)
+4. [04 Haldane 模型](04-haldane.md)
+5. [05 光子 Chern 绝缘体](05-photonic-chern.md)
+6. [06 2008 PRL / 2009 Nature](06-classic-papers.md)
+7. [07 Valley 与 T/P 对称性](07-valley-symmetry.md)
+
+量子力学主教材与基础诊断位于 [foundations/griffiths.md](../foundations/griffiths.md)。
+
+记录约定：学习前的任务说明可由 AI 编写；实际解释、推导是否独立完成，必须附证据。每次更新专题结论前说明来源与当前掌握层级。
