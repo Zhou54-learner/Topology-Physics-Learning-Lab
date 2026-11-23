@@ -1,6 +1,6 @@
 # 专题索引
 
-按手稿相关主题建立七个学习入口。专题不是现成答案；每个入口只预先给出“为什么学、必须推什么、必须能解释什么、怎么验证”。
+按刘老师手稿相关主题建立七个拓扑专题。**进入这些专题前，不设先行测试；从 [数学与波动](../foundations/00-math-wave-tools.md) 和 [Griffiths 量子力学](../foundations/griffiths.md) 系统开始。**
 
 1. [01 一维能带 / Bloch / 紧束缚](01-bands-bloch-tight-binding.md)
 2. [02 Berry 与几何相位](02-berry-geometric-phase.md)
@@ -10,6 +10,6 @@
 6. [06 2008 PRL / 2009 Nature](06-classic-papers.md)
 7. [07 Valley 与 T/P 对称性](07-valley-symmetry.md)
 
-量子力学主教材与基础诊断位于 [foundations/griffiths.md](../foundations/griffiths.md)。
+专题不是现成答案；每个入口只预先给出“为什么学、必须推什么、必须能解释什么、怎么验证”。
 
 记录约定：学习前的任务说明可由 AI 编写；实际解释、推导是否独立完成，必须附证据。每次更新专题结论前说明来源与当前掌握层级。
