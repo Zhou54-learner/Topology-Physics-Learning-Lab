@@ -1,6 +1,6 @@
 # 2026-11-24｜波动方程、叠加与干涉：推导证据索引
 
-本文件由 AI 根据用户提交的五张手稿转录关键步骤，原始图片未上传仓库。原话与认知变化见 [学习日志](../learning-journal/2026-11-24-wave-superposition.md)。转录不冒充原始手写件。
+本文件由 AI 根据用户提交的五张手稿转录关键步骤，原始照片见下方索引。原话与认知变化见 [学习日志](../learning-journal/2026-11-24-wave-superposition.md)。转录不冒充原始手写件。
 
 | 任务 | 实际表现 | 证据状态 |
 | --- | --- | --- |
@@ -10,6 +10,14 @@
 | 证明线性叠加 | 对常系数线性组合直接求导并代入 | independent-first-attempt；一处中间下标笔误 |
 | 两列等幅同向简谐波叠加 | 独立和差化积；相长相消条件正确 | independent-first-attempt；负振幅与零振幅相位需补 |
 | 能量交叉项 | AI 给出平方展开及能量守恒解释 | demonstration；未检验 |
+
+## 原始手写推导照片
+
+1. [行波](images/2026-11-24/01-traveling-wave.jpg)
+2. [弦波方程初次推导（含错误）](images/2026-11-24/02-wave-equation-first-attempt.jpg)
+3. [弦波方程修正稿与波速](images/2026-11-24/03-wave-equation-corrected.jpg)
+4. [线性叠加](images/2026-11-24/04-linear-superposition.jpg)
+5. [相位与干涉](images/2026-11-24/05-phase-interference.jpg)
 
 ## 波动方程：受提示的推导和纠错
 
