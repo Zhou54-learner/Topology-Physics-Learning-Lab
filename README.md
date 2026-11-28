@@ -13,6 +13,7 @@
 基础补充源于**用户对教学方式的选择**；它不是刘老师手稿上的逐字原文。量子力学仍以 Griffiths 为主，数学与经典波动只是服务于理解的桥梁。
 
 - [刘老师手稿及辨认范围](roadmap/teacher-notes.md)：保留原始事项与不确定之处。
+- [八周指导性规划（2026-11-30—2027-01-23）](roadmap/eight-week-guidance.md)：阶段目标、首周逐日安排及动态调整原则。
 - [从零起步的具体学习路径](roadmap/zero-based-study-sequence.md)：入门顺序、物理问题与推导目标。
 - [学习地图与知识依赖](roadmap/learning-map.md)：明确哪些是手稿要求、哪些是学习设计补充。
 - [掌握标准与教学协议](roadmap/mastery.md)：核心公式无提示手推，物理机制讲清楚。
