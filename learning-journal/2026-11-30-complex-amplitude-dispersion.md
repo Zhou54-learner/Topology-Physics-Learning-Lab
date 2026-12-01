@@ -1,6 +1,6 @@
 # 2026-11-30｜复振幅与经典波动基础收尾
 
-本次按首周周一计划推进 Q15、Q17 复测和 Q18—20。学习实际发生于 11 月 30 日；12 月 1 日整理。手稿推导、独立性判断及 AI 补充见[推导档案](../derivations/2026-11-30-complex-amplitude-dispersion.md)；六张聊天附件的字节校验值见[素材清单](../derivations/2026-11-30-source-manifest.md)，远程原图待同步。
+本次按首周周一计划推进 Q15、Q17 复测和 Q18—20。学习实际发生于 11 月 30 日；12 月 1 日整理。手稿推导、独立性判断及 AI 补充见[推导档案](../derivations/2026-11-30-complex-amplitude-dispersion.md)；六张手稿原图已归档并逐张通过 SHA-256 核验，见[素材清单](../derivations/2026-11-30-source-manifest.md)。
 
 ## 一、Q15 与 Q17：从方程理解复指数演化
 

@@ -22,4 +22,4 @@
 
 ## 2026-11-30 推导入口
 
-- [Q15、Q17 复测及 Q18—20 推导审阅](2026-11-30-complex-amplitude-dispersion.md)；[原始素材清单](2026-11-30-source-manifest.md)（原图待同步）。
+- [Q15、Q17 复测及 Q18—20 推导审阅](2026-11-30-complex-amplitude-dispersion.md)；[原始素材清单](2026-11-30-source-manifest.md)（六张原图均已归档，逐张 SHA-256 核验通过）。
