@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1240" height="528" viewBox="0 0 1240 528" role="img" aria-labelledby="title desc">
+<title id="title">同一个态经过两种反演，会到哪里？</title><desc id="desc">左图在同一格点比较波函数的相位。右图选一条键的中点 O 为空间反演中心。分别追踪波矢与子格。</desc>
+<g font-family="DejaVu Sans, Arial, Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif">
+<rect x="0" y="0" width="1240" height="528" fill="#FCFBF6"/>
+<text x="44" y="59" font-size="28" font-weight="700" text-anchor="start" fill="#04776F" >02</text>
+<path d="M103 32 L103 65" fill="none" stroke="#C1D0CF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="128" y="60" font-size="32" font-weight="700" text-anchor="start" fill="#172E3E" >同一个态经过两种反演，会到哪里？</text>
+<text x="1198" y="59" font-size="19" font-weight="400" text-anchor="end" fill="#455F6D" >忽略自旋的蜂窝晶格</text>
+<path d="M44 89 L1196 89" fill="none" stroke="#C1D0CF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="310" y="136" font-size="23" font-weight="700" text-anchor="middle" fill="#455F6D" >时间反演 T  ·  固定格点，倒放过程</text>
+<text x="918" y="136" font-size="23" font-weight="700" text-anchor="middle" fill="#455F6D" >空间反演 P  ·  以键的中点 O 为中心</text>
+<path d="M620 119 L620 451" fill="none" stroke="#C1D0CF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="168" cy="277" r="78" fill="none" stroke="#C1D0CF" stroke-width="2"/>
+<path d="M84 277 L253 277" fill="none" stroke="#C1D0CF" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M168 361 L168 193" fill="none" stroke="#C1D0CF" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="454" cy="277" r="78" fill="none" stroke="#C1D0CF" stroke-width="2"/>
+<path d="M370 277 L539 277" fill="none" stroke="#C1D0CF" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M454 361 L454 193" fill="none" stroke="#C1D0CF" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M168 277 L212.83 227.21" fill="none" stroke="#C55333" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="220.19,219.03 216.62,231.97 207.7,223.94" fill="#C55333"/>
+<circle cx="168" cy="277" r="3.2" fill="#C55333" stroke="none" stroke-width="0"/>
+<path d="M196 277 A28 28 0 0 0 186.74 256.19" fill="none" stroke="#C55333" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="218" y="263" font-size="24" font-weight="400" text-anchor="middle" fill="#C55333" >φ</text>
+<text x="168" y="401" font-size="21" font-weight="400" text-anchor="middle" fill="#455F6D" >A 上的复振幅</text>
+<path d="M275 277 L336 277" fill="none" stroke="#172E3E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="348,277 335,283.5 335,270.5" fill="#172E3E"/>
+<text x="311" y="257" font-size="23" font-weight="700" text-anchor="middle" fill="#172E3E" >T</text>
+<circle cx="454" cy="277" r="23" fill="#FCFBF6" stroke="none" stroke-width="0"/>
+<text x="454" y="288" font-size="34" font-weight="700" text-anchor="middle" fill="#C55333" >?</text>
+<text x="454" y="401" font-size="21" font-weight="400" text-anchor="middle" fill="#455F6D" >相位怎样变？</text>
+<defs><clipPath id="bounds"><rect x="682" y="164" width="488" height="251"/></clipPath></defs>
+<g clip-path="url(#bounds)">
+<path d="M666.19 180 L666.19 80" fill="none" stroke="#C6D3D2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M666.19 180 L752.79 230" fill="none" stroke="#C6D3D2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M666.19 180 L579.59 230" fill="none" stroke="#C6D3D2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M579.59 330 L579.59 230" fill="none" stroke="#C6D3D2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M579.59 330 L666.19 380" fill="none" stroke="#C6D3D2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M579.59 330 L492.99 380" fill="none" stroke="#C6D3D2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M839.4 180 L839.4 80" fill="none" stroke="#C6D3D2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M839.4 180 L926 230" fill="none" stroke="#C6D3D2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M839.4 180 L752.79 230" fill="none" stroke="#C6D3D2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M752.79 330 L752.79 230" fill="none" stroke="#C6D3D2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M752.79 330 L839.4 380" fill="none" stroke="#C6D3D2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M752.79 330 L666.19 380" fill="none" stroke="#C6D3D2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M666.19 480 L666.19 380" fill="none" stroke="#C6D3D2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M666.19 480 L752.79 530" fill="none" stroke="#C6D3D2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M666.19 480 L579.59 530" fill="none" stroke="#C6D3D2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1012.6 180 L1012.6 80" fill="none" stroke="#C6D3D2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1012.6 180 L1099.21 230" fill="none" stroke="#C6D3D2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1012.6 180 L926 230" fill="none" stroke="#C6D3D2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M926 330 L926 230" fill="none" stroke="#C6D3D2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M926 330 L1012.6 380" fill="none" stroke="#C6D3D2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M926 330 L839.4 380" fill="none" stroke="#C6D3D2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M839.4 480 L839.4 380" fill="none" stroke="#C6D3D2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M839.4 480 L926 530" fill="none" stroke="#C6D3D2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M839.4 480 L752.79 530" fill="none" stroke="#C6D3D2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1185.81 180 L1185.81 80" fill="none" stroke="#C6D3D2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1185.81 180 L1272.41 230" fill="none" stroke="#C6D3D2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1185.81 180 L1099.21 230" fill="none" stroke="#C6D3D2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1099.21 330 L1099.21 230" fill="none" stroke="#C6D3D2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1099.21 330 L1185.81 380" fill="none" stroke="#C6D3D2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1099.21 330 L1012.6 380" fill="none" stroke="#C6D3D2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1012.6 480 L1012.6 380" fill="none" stroke="#C6D3D2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1012.6 480 L1099.21 530" fill="none" stroke="#C6D3D2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1012.6 480 L926 530" fill="none" stroke="#C6D3D2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1272.41 330 L1272.41 230" fill="none" stroke="#C6D3D2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1272.41 330 L1359.01 380" fill="none" stroke="#C6D3D2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1272.41 330 L1185.81 380" fill="none" stroke="#C6D3D2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1185.81 480 L1185.81 380" fill="none" stroke="#C6D3D2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1185.81 480 L1272.41 530" fill="none" stroke="#C6D3D2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1185.81 480 L1099.21 530" fill="none" stroke="#C6D3D2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="666.19" cy="180" r="7" fill="#E8B5A6" stroke="none" stroke-width="0"/>
+<circle cx="666.19" cy="80" r="7" fill="#FCFBF6" stroke="#74B4AB" stroke-width="3"/>
+<circle cx="579.59" cy="330" r="7" fill="#E8B5A6" stroke="none" stroke-width="0"/>
+<circle cx="579.59" cy="230" r="7" fill="#FCFBF6" stroke="#74B4AB" stroke-width="3"/>
+<circle cx="839.4" cy="180" r="7" fill="#E8B5A6" stroke="none" stroke-width="0"/>
+<circle cx="839.4" cy="80" r="7" fill="#FCFBF6" stroke="#74B4AB" stroke-width="3"/>
+<circle cx="752.79" cy="330" r="7" fill="#E8B5A6" stroke="none" stroke-width="0"/>
+<circle cx="752.79" cy="230" r="7" fill="#FCFBF6" stroke="#74B4AB" stroke-width="3"/>
+<circle cx="666.19" cy="480" r="7" fill="#E8B5A6" stroke="none" stroke-width="0"/>
+<circle cx="666.19" cy="380" r="7" fill="#FCFBF6" stroke="#74B4AB" stroke-width="3"/>
+<circle cx="1012.6" cy="180" r="7" fill="#E8B5A6" stroke="none" stroke-width="0"/>
+<circle cx="1012.6" cy="80" r="7" fill="#FCFBF6" stroke="#74B4AB" stroke-width="3"/>
+<circle cx="926" cy="330" r="7" fill="#E8B5A6" stroke="none" stroke-width="0"/>
+<circle cx="926" cy="230" r="7" fill="#FCFBF6" stroke="#74B4AB" stroke-width="3"/>
+<circle cx="839.4" cy="480" r="7" fill="#E8B5A6" stroke="none" stroke-width="0"/>
+<circle cx="839.4" cy="380" r="7" fill="#FCFBF6" stroke="#74B4AB" stroke-width="3"/>
+<circle cx="1185.81" cy="180" r="7" fill="#E8B5A6" stroke="none" stroke-width="0"/>
+<circle cx="1185.81" cy="80" r="7" fill="#FCFBF6" stroke="#74B4AB" stroke-width="3"/>
+<circle cx="1099.21" cy="330" r="7" fill="#E8B5A6" stroke="none" stroke-width="0"/>
+<circle cx="1099.21" cy="230" r="7" fill="#FCFBF6" stroke="#74B4AB" stroke-width="3"/>
+<circle cx="1012.6" cy="480" r="7" fill="#E8B5A6" stroke="none" stroke-width="0"/>
+<circle cx="1012.6" cy="380" r="7" fill="#FCFBF6" stroke="#74B4AB" stroke-width="3"/>
+<circle cx="1272.41" cy="330" r="7" fill="#E8B5A6" stroke="none" stroke-width="0"/>
+<circle cx="1272.41" cy="230" r="7" fill="#FCFBF6" stroke="#74B4AB" stroke-width="3"/>
+<circle cx="1185.81" cy="480" r="7" fill="#E8B5A6" stroke="none" stroke-width="0"/>
+<circle cx="1185.81" cy="380" r="7" fill="#FCFBF6" stroke="#74B4AB" stroke-width="3"/>
+</g>
+<path d="M926 330 L926 230" fill="none" stroke="#172E3E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="926" cy="230" r="12" fill="#FCFBF6" stroke="#04776F" stroke-width="5"/>
+<circle cx="926" cy="330" r="14" fill="#C55333" stroke="none" stroke-width="0"/>
+<text x="950" y="340" font-size="24" font-weight="700" text-anchor="start" fill="#C55333" >A</text>
+<text x="950" y="238" font-size="24" font-weight="700" text-anchor="start" fill="#04776F" >B</text>
+<circle cx="926" cy="280" r="6.5" fill="#172E3E" stroke="#FCFBF6" stroke-width="2"/>
+<text x="901" y="288" font-size="21" font-weight="700" text-anchor="end" fill="#172E3E" >O</text>
+<path d="M44 450 L1196 450" fill="none" stroke="#C1D0CF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="620" y="497" font-size="23" font-weight="400" text-anchor="middle" fill="#172E3E" >从 K 点只在 A 子格上有振幅的态出发。对 T 和 P，分别写出变换后的波矢与子格。</text>
+</g></svg>

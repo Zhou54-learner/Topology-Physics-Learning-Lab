@@ -1,6 +1,6 @@
 # 专题索引
 
-按刘老师手稿相关主题建立七个拓扑专题。**进入这些专题前，不设先行测试；从 [数学与波动](../foundations/00-math-wave-tools.md) 和 [Griffiths 量子力学](../foundations/griffiths.md) 系统开始。**
+按刘老师手稿相关主题建立七个拓扑专题。长期路线从[数学与波动](../foundations/00-math-wave-tools.md)和 [Griffiths 量子力学](../foundations/griffiths.md)系统开始，不设先行测试。12 月 13—18 日按[蜂窝晶格与光子晶体学习路径](../roadmap/2026-12-haldane-to-photonics.md)跨专题调用所需概念，保留各专题的独立验收要求。
 
 1. [01 一维能带 / Bloch / 紧束缚](01-bands-bloch-tight-binding.md)
 2. [02 Berry 与几何相位](02-berry-geometric-phase.md)

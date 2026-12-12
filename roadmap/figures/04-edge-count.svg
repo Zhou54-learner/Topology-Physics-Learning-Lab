@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1240" height="528" viewBox="0 0 1240 528" role="img" aria-labelledby="title desc">
+<title id="title">净多一条正向通道，能否断定没有反向通道？</title><desc id="desc">同一界面在两种条件下的假想色散。灰色是体态投影，虚线表示考察能量。数交点并判断各交点处斜率正负。</desc>
+<g font-family="DejaVu Sans, Arial, Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif">
+<rect x="0" y="0" width="1240" height="528" fill="#FCFBF6"/>
+<text x="44" y="59" font-size="28" font-weight="700" text-anchor="start" fill="#04776F" >04</text>
+<path d="M103 32 L103 65" fill="none" stroke="#C1D0CF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="128" y="60" font-size="32" font-weight="700" text-anchor="start" fill="#172E3E" >净多一条正向通道，能否断定没有反向通道？</text>
+<text x="1198" y="59" font-size="19" font-weight="400" text-anchor="end" fill="#455F6D" >假想界面色散 · 非计算结果</text>
+<path d="M44 89 L1196 89" fill="none" stroke="#C1D0CF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="312" y="136" font-size="23" font-weight="700" text-anchor="middle" fill="#455F6D" >界面 甲</text>
+<rect x="99" y="159" width="420" height="40" fill="#DCE7E5"/>
+<rect x="99" y="387" width="420" height="39" fill="#DCE7E5"/>
+<path d="M99 199 L519 199" fill="none" stroke="#9EBBB6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M99 387 L519 387" fill="none" stroke="#9EBBB6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="114" y="187" font-size="18" font-weight="400" text-anchor="start" fill="#455F6D" >体态</text>
+<text x="506" y="414" font-size="18" font-weight="400" text-anchor="end" fill="#455F6D" >体态</text>
+<path d="M99 293 L519 293" fill="none" stroke="#C55333" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="8 6"/>
+<text x="84" y="300" font-size="20" font-weight="400" text-anchor="end" fill="#C55333" >E₀</text>
+<path d="M99 427 L531 427" fill="none" stroke="#172E3E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="542,427 530,433 530,421" fill="#172E3E"/>
+<path d="M99 427 L99 162" fill="none" stroke="#172E3E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="99,151 105,163 93,163" fill="#172E3E"/>
+<text x="77" y="169" font-size="21" font-weight="400" text-anchor="middle" fill="#172E3E" >E</text>
+<text x="559" y="432" font-size="19" font-weight="400" text-anchor="middle" fill="#172E3E" >k∥</text>
+<path d="M162.0 387 L456.0 199" fill="none" stroke="#04776F" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="920" y="136" font-size="23" font-weight="700" text-anchor="middle" fill="#455F6D" >界面 乙</text>
+<rect x="707" y="159" width="420" height="40" fill="#DCE7E5"/>
+<rect x="707" y="387" width="420" height="39" fill="#DCE7E5"/>
+<path d="M707 199 L1127 199" fill="none" stroke="#9EBBB6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M707 387 L1127 387" fill="none" stroke="#9EBBB6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="722" y="187" font-size="18" font-weight="400" text-anchor="start" fill="#455F6D" >体态</text>
+<text x="1114" y="414" font-size="18" font-weight="400" text-anchor="end" fill="#455F6D" >体态</text>
+<path d="M707 293 L1127 293" fill="none" stroke="#C55333" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="8 6"/>
+<text x="692" y="300" font-size="20" font-weight="400" text-anchor="end" fill="#C55333" >E₀</text>
+<path d="M707 427 L1139 427" fill="none" stroke="#172E3E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="1150,427 1138,433 1138,421" fill="#172E3E"/>
+<path d="M707 427 L707 162" fill="none" stroke="#172E3E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="707,151 713,163 701,163" fill="#172E3E"/>
+<text x="685" y="169" font-size="21" font-weight="400" text-anchor="middle" fill="#172E3E" >E</text>
+<text x="1167" y="432" font-size="19" font-weight="400" text-anchor="middle" fill="#172E3E" >k∥</text>
+<path d="M739 387 L742 379.02 L745 371.36 L748 364.03 L751 357.01 L754 350.3 L757 343.9 L760 337.79 L763 331.97 L766 326.44 L769 321.2 L772 316.23 L775 311.53 L778 307.09 L781 302.91 L784 298.99 L787 295.32 L790 291.88 L793 288.69 L796 285.72 L799 282.98 L802 280.46 L805 278.16 L808 276.06 L811 274.17 L814 272.47 L817 270.97 L820 269.65 L823 268.51 L826 267.55 L829 266.76 L832 266.13 L835 265.66 L838 265.34 L841 265.17 L844 265.15 L847 265.25 L850 265.49 L853 265.86 L856 266.34 L859 266.94 L862 267.64 L865 268.45 L868 269.35 L871 270.35 L874 271.43 L877 272.59 L880 273.82 L883 275.13 L886 276.5 L889 277.92 L892 279.4 L895 280.93 L898 282.49 L901 284.09 L904 285.72 L907 287.38 L910 289.05 L913 290.74 L916 292.43 L919 294.13 L922 295.82 L925 297.51 L928 299.17 L931 300.82 L934 302.44 L937 304.03 L940 305.59 L943 307.1 L946 308.56 L949 309.97 L952 311.31 L955 312.6 L958 313.81 L961 314.94 L964 316 L967 316.96 L970 317.83 L973 318.61 L976 319.28 L979 319.84 L982 320.28 L985 320.6 L988 320.8 L991 320.86 L994 320.79 L997 320.57 L1000 320.2 L1003 319.68 L1006 319 L1009 318.15 L1012 317.13 L1015 315.93 L1018 314.55 L1021 312.99 L1024 311.23 L1027 309.27 L1030 307.1 L1033 304.72 L1036 302.13 L1039 299.32 L1042 296.27 L1045 293 L1048 289.49 L1051 285.73 L1054 281.72 L1057 277.46 L1060 272.94 L1063 268.15 L1066 263.08 L1069 257.74 L1072 252.12 L1075 246.21 L1078 240 L1081 233.5 L1084 226.68 L1087 219.56 L1090 212.12 L1093 204.36 L1095.0 199" fill="none" stroke="#04776F" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M620 119 L620 436" fill="none" stroke="#C1D0CF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M44 459 L1196 459" fill="none" stroke="#C1D0CF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="620" y="500" font-size="22" font-weight="400" text-anchor="middle" fill="#172E3E" >固定同一条界面，沿 E₀ 数交点，再按色散斜率的正负分别计数。两图的净通道数相同吗？</text>
+</g></svg>

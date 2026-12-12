@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1240" height="528" viewBox="0 0 1240 528" role="img" aria-labelledby="title desc">
+<title id="title">只改一个本征矢的相位，绕一圈会怎样？</title><desc id="desc">在波矢空间沿 1、2、3、4、1 逆时针走一圈。只对第三个态乘一个相位因子，追踪相邻两段的内积。</desc>
+<g font-family="DejaVu Sans, Arial, Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif">
+<rect x="0" y="0" width="1240" height="528" fill="#FCFBF6"/>
+<text x="44" y="59" font-size="28" font-weight="700" text-anchor="start" fill="#04776F" >03</text>
+<path d="M103 32 L103 65" fill="none" stroke="#C1D0CF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="128" y="60" font-size="32" font-weight="700" text-anchor="start" fill="#172E3E" >只改一个本征矢的相位，绕一圈会怎样？</text>
+<text x="1198" y="59" font-size="19" font-weight="400" text-anchor="end" fill="#455F6D" >单条孤立能带 · 概念示意</text>
+<path d="M44 89 L1196 89" fill="none" stroke="#C1D0CF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="307" y="136" font-size="23" font-weight="700" text-anchor="middle" fill="#455F6D" >波矢空间  ·  沿同一条带取四个点</text>
+<text x="912" y="136" font-size="23" font-weight="700" text-anchor="middle" fill="#455F6D" >局部放大  ·  只改变第 3 点的相位约定</text>
+<path d="M612 119 L612 451" fill="none" stroke="#C1D0CF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M112 412 L512 412" fill="none" stroke="#455F6D" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="523,412 511,418 511,406" fill="#455F6D"/>
+<path d="M112 412 L112 179" fill="none" stroke="#455F6D" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="112,168 118,180 106,180" fill="#455F6D"/>
+<text x="550" y="419" font-size="22" font-weight="400" text-anchor="middle" fill="#455F6D" >kₓ</text>
+<text x="86" y="181" font-size="22" font-weight="400" text-anchor="middle" fill="#455F6D" >kᵧ</text>
+<path d="M190 357 L450 357" fill="none" stroke="#04776F" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M273.2 357 L333 357" fill="none" stroke="#04776F" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="346,357 332,364 332,350" fill="#04776F"/>
+<path d="M450 357 L450 207" fill="none" stroke="#4F569D" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M450 309 L450 280" fill="none" stroke="#4F569D" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="450,267 457,281 443,281" fill="#4F569D"/>
+<path d="M450 207 L190 207" fill="none" stroke="#4F569D" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M366.8 207 L307 207" fill="none" stroke="#4F569D" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="294,207 308,200 308,214" fill="#4F569D"/>
+<path d="M190 207 L190 357" fill="none" stroke="#04776F" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M190 255 L190 284" fill="none" stroke="#04776F" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="190,297 183,283 197,283" fill="#04776F"/>
+<circle cx="190" cy="357" r="19" fill="#FCFBF6" stroke="#04776F" stroke-width="3"/>
+<text x="190" y="364" font-size="20" font-weight="700" text-anchor="middle" fill="#04776F" >1</text>
+<circle cx="450" cy="357" r="19" fill="#FCFBF6" stroke="#04776F" stroke-width="3"/>
+<text x="450" y="364" font-size="20" font-weight="700" text-anchor="middle" fill="#04776F" >2</text>
+<circle cx="450" cy="207" r="19" fill="#4F569D" stroke="#4F569D" stroke-width="3"/>
+<text x="450" y="214" font-size="20" font-weight="700" text-anchor="middle" fill="#FCFBF6" >3</text>
+<circle cx="190" cy="207" r="19" fill="#FCFBF6" stroke="#04776F" stroke-width="3"/>
+<text x="190" y="214" font-size="20" font-weight="700" text-anchor="middle" fill="#04776F" >4</text>
+<text x="320" y="289" font-size="20" font-weight="400" text-anchor="middle" fill="#455F6D" >同一条闭合路径</text>
+<circle cx="705" cy="236" r="36" fill="#FCFBF6" stroke="#04776F" stroke-width="2.5"/>
+<text x="705" y="244" font-size="25" font-weight="700" text-anchor="middle" fill="#04776F" >u₂</text>
+<circle cx="905" cy="236" r="36" fill="#4F569D" stroke="#4F569D" stroke-width="2.5"/>
+<text x="905" y="244" font-size="25" font-weight="700" text-anchor="middle" fill="#FCFBF6" >u₃</text>
+<circle cx="1105" cy="236" r="36" fill="#FCFBF6" stroke="#04776F" stroke-width="2.5"/>
+<text x="1105" y="244" font-size="25" font-weight="700" text-anchor="middle" fill="#04776F" >u₄</text>
+<path d="M749 236 L850 236" fill="none" stroke="#4F569D" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="861,236 849,242 849,230" fill="#4F569D"/>
+<text x="805" y="200" font-size="19" font-weight="400" text-anchor="middle" fill="#4F569D" >〈u₂ | u₃〉</text>
+<path d="M949 236 L1050 236" fill="none" stroke="#4F569D" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="1061,236 1049,242 1049,230" fill="#4F569D"/>
+<text x="1005" y="200" font-size="19" font-weight="400" text-anchor="middle" fill="#4F569D" >〈u₃ | u₄〉</text>
+<path d="M905 280 L905 315" fill="none" stroke="#4F569D" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="905,326 899,314 911,314" fill="#4F569D"/>
+<text x="905" y="363" font-size="26" font-weight="700" text-anchor="middle" fill="#4F569D" >u₃  →  exp(iχ) u₃</text>
+<text x="905" y="414" font-size="21" font-weight="400" text-anchor="middle" fill="#455F6D" >哪两段的内积受到影响？</text>
+<path d="M44 450 L1196 450" fill="none" stroke="#C1D0CF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="620" y="497" font-size="23" font-weight="400" text-anchor="middle" fill="#172E3E" >先追踪每段内积的相位，再看四段的乘积。这里的回路画在波矢空间里。</text>
+</g></svg>

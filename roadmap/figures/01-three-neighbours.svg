@@ -1,0 +1,141 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1240" height="528" viewBox="0 0 1240 528" role="img" aria-labelledby="title desc">
+<title id="title">三个近邻都能传来振幅，合起来会怎样？</title><desc id="desc">中心 A 有三个等距的 B 近邻。比较两行相位不同的等长复振幅，预测它们的矢量和。</desc>
+<g font-family="DejaVu Sans, Arial, Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif">
+<rect x="0" y="0" width="1240" height="528" fill="#FCFBF6"/>
+<text x="44" y="59" font-size="28" font-weight="700" text-anchor="start" fill="#04776F" >01</text>
+<path d="M103 32 L103 65" fill="none" stroke="#C1D0CF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="128" y="60" font-size="32" font-weight="700" text-anchor="start" fill="#172E3E" >三个近邻都能传来振幅，合起来会怎样？</text>
+<text x="1198" y="59" font-size="19" font-weight="400" text-anchor="end" fill="#455F6D" >实空间与复平面</text>
+<path d="M44 89 L1196 89" fill="none" stroke="#C1D0CF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="280" y="136" font-size="23" font-weight="700" text-anchor="middle" fill="#455F6D" >实空间  ·  选定一个 A 格点</text>
+<defs><clipPath id="bounds"><rect x="49" y="153" width="462" height="271"/></clipPath></defs>
+<g clip-path="url(#bounds)">
+<path d="M69.56 164.5 L69.56 83.5" fill="none" stroke="#C6D3D2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M69.56 164.5 L139.7 205" fill="none" stroke="#C6D3D2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M69.56 164.5 L-0.59 205" fill="none" stroke="#C6D3D2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-0.59 286 L-0.59 205" fill="none" stroke="#C6D3D2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-0.59 286 L69.56 326.5" fill="none" stroke="#C6D3D2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-0.59 286 L-70.74 326.5" fill="none" stroke="#C6D3D2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M209.85 164.5 L209.85 83.5" fill="none" stroke="#C6D3D2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M209.85 164.5 L280 205" fill="none" stroke="#C6D3D2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M209.85 164.5 L139.7 205" fill="none" stroke="#C6D3D2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M139.7 286 L139.7 205" fill="none" stroke="#C6D3D2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M139.7 286 L209.85 326.5" fill="none" stroke="#C6D3D2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M139.7 286 L69.56 326.5" fill="none" stroke="#C6D3D2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M69.56 407.5 L69.56 326.5" fill="none" stroke="#C6D3D2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M69.56 407.5 L139.7 448" fill="none" stroke="#C6D3D2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M69.56 407.5 L-0.59 448" fill="none" stroke="#C6D3D2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M350.15 164.5 L350.15 83.5" fill="none" stroke="#C6D3D2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M350.15 164.5 L420.3 205" fill="none" stroke="#C6D3D2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M350.15 164.5 L280 205" fill="none" stroke="#C6D3D2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M280 286 L280 205" fill="none" stroke="#C6D3D2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M280 286 L350.15 326.5" fill="none" stroke="#C6D3D2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M280 286 L209.85 326.5" fill="none" stroke="#C6D3D2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M209.85 407.5 L209.85 326.5" fill="none" stroke="#C6D3D2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M209.85 407.5 L280 448" fill="none" stroke="#C6D3D2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M209.85 407.5 L139.7 448" fill="none" stroke="#C6D3D2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M490.44 164.5 L490.44 83.5" fill="none" stroke="#C6D3D2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M490.44 164.5 L560.59 205" fill="none" stroke="#C6D3D2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M490.44 164.5 L420.3 205" fill="none" stroke="#C6D3D2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M420.3 286 L420.3 205" fill="none" stroke="#C6D3D2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M420.3 286 L490.44 326.5" fill="none" stroke="#C6D3D2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M420.3 286 L350.15 326.5" fill="none" stroke="#C6D3D2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M350.15 407.5 L350.15 326.5" fill="none" stroke="#C6D3D2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M350.15 407.5 L420.3 448" fill="none" stroke="#C6D3D2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M350.15 407.5 L280 448" fill="none" stroke="#C6D3D2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M560.59 286 L560.59 205" fill="none" stroke="#C6D3D2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M560.59 286 L630.74 326.5" fill="none" stroke="#C6D3D2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M560.59 286 L490.44 326.5" fill="none" stroke="#C6D3D2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M490.44 407.5 L490.44 326.5" fill="none" stroke="#C6D3D2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M490.44 407.5 L560.59 448" fill="none" stroke="#C6D3D2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M490.44 407.5 L420.3 448" fill="none" stroke="#C6D3D2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="69.56" cy="164.5" r="7" fill="#E8B5A6" stroke="none" stroke-width="0"/>
+<circle cx="69.56" cy="83.5" r="7" fill="#FCFBF6" stroke="#74B4AB" stroke-width="3"/>
+<circle cx="-0.59" cy="286" r="7" fill="#E8B5A6" stroke="none" stroke-width="0"/>
+<circle cx="-0.59" cy="205" r="7" fill="#FCFBF6" stroke="#74B4AB" stroke-width="3"/>
+<circle cx="209.85" cy="164.5" r="7" fill="#E8B5A6" stroke="none" stroke-width="0"/>
+<circle cx="209.85" cy="83.5" r="7" fill="#FCFBF6" stroke="#74B4AB" stroke-width="3"/>
+<circle cx="139.7" cy="286" r="7" fill="#E8B5A6" stroke="none" stroke-width="0"/>
+<circle cx="139.7" cy="205" r="7" fill="#FCFBF6" stroke="#74B4AB" stroke-width="3"/>
+<circle cx="69.56" cy="407.5" r="7" fill="#E8B5A6" stroke="none" stroke-width="0"/>
+<circle cx="69.56" cy="326.5" r="7" fill="#FCFBF6" stroke="#74B4AB" stroke-width="3"/>
+<circle cx="350.15" cy="164.5" r="7" fill="#E8B5A6" stroke="none" stroke-width="0"/>
+<circle cx="350.15" cy="83.5" r="7" fill="#FCFBF6" stroke="#74B4AB" stroke-width="3"/>
+<circle cx="280" cy="286" r="7" fill="#E8B5A6" stroke="none" stroke-width="0"/>
+<circle cx="280" cy="205" r="7" fill="#FCFBF6" stroke="#74B4AB" stroke-width="3"/>
+<circle cx="209.85" cy="407.5" r="7" fill="#E8B5A6" stroke="none" stroke-width="0"/>
+<circle cx="209.85" cy="326.5" r="7" fill="#FCFBF6" stroke="#74B4AB" stroke-width="3"/>
+<circle cx="490.44" cy="164.5" r="7" fill="#E8B5A6" stroke="none" stroke-width="0"/>
+<circle cx="490.44" cy="83.5" r="7" fill="#FCFBF6" stroke="#74B4AB" stroke-width="3"/>
+<circle cx="420.3" cy="286" r="7" fill="#E8B5A6" stroke="none" stroke-width="0"/>
+<circle cx="420.3" cy="205" r="7" fill="#FCFBF6" stroke="#74B4AB" stroke-width="3"/>
+<circle cx="350.15" cy="407.5" r="7" fill="#E8B5A6" stroke="none" stroke-width="0"/>
+<circle cx="350.15" cy="326.5" r="7" fill="#FCFBF6" stroke="#74B4AB" stroke-width="3"/>
+<circle cx="560.59" cy="286" r="7" fill="#E8B5A6" stroke="none" stroke-width="0"/>
+<circle cx="560.59" cy="205" r="7" fill="#FCFBF6" stroke="#74B4AB" stroke-width="3"/>
+<circle cx="490.44" cy="407.5" r="7" fill="#E8B5A6" stroke="none" stroke-width="0"/>
+<circle cx="490.44" cy="326.5" r="7" fill="#FCFBF6" stroke="#74B4AB" stroke-width="3"/>
+</g>
+<path d="M280 286 L280 205" fill="none" stroke="#172E3E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="280" cy="205" r="12" fill="#FCFBF6" stroke="#04776F" stroke-width="5"/>
+<path d="M280 286 L350.15 326.5" fill="none" stroke="#172E3E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="350.15" cy="326.5" r="12" fill="#FCFBF6" stroke="#04776F" stroke-width="5"/>
+<path d="M280 286 L209.85 326.5" fill="none" stroke="#172E3E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="209.85" cy="326.5" r="12" fill="#FCFBF6" stroke="#04776F" stroke-width="5"/>
+<circle cx="280" cy="286" r="14" fill="#C55333" stroke="none" stroke-width="0"/>
+<text x="253" y="280" font-size="24" font-weight="700" text-anchor="middle" fill="#C55333" >A</text>
+<text x="313" y="223" font-size="24" font-weight="700" text-anchor="start" fill="#04776F" >B₁</text>
+<text x="376" y="333" font-size="24" font-weight="700" text-anchor="start" fill="#04776F" >B₂</text>
+<text x="184" y="333" font-size="24" font-weight="700" text-anchor="end" fill="#04776F" >B₃</text>
+<path d="M538 119 L538 451" fill="none" stroke="#C1D0CF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="872" y="136" font-size="23" font-weight="700" text-anchor="middle" fill="#455F6D" >复平面  ·  三个等长的贡献</text>
+<text x="732" y="184" font-size="21" font-weight="700" text-anchor="middle" fill="#04776F" >B₁</text>
+<circle cx="732" cy="237" r="35" fill="none" stroke="#C1D0CF" stroke-width="2"/>
+<path d="M691 237 L774 237" fill="none" stroke="#C1D0CF" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M732 278 L732 196" fill="none" stroke="#C1D0CF" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M732 237 L756 237" fill="none" stroke="#04776F" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="767,237 755,243 755,231" fill="#04776F"/>
+<circle cx="732" cy="237" r="3.2" fill="#04776F" stroke="none" stroke-width="0"/>
+<text x="732" y="303" font-size="19" font-weight="400" text-anchor="middle" fill="#455F6D" >0°</text>
+<circle cx="732" cy="355" r="35" fill="none" stroke="#C1D0CF" stroke-width="2"/>
+<path d="M691 355 L774 355" fill="none" stroke="#C1D0CF" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M732 396 L732 314" fill="none" stroke="#C1D0CF" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M732 355 L756 355" fill="none" stroke="#04776F" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="767,355 755,361 755,349" fill="#04776F"/>
+<circle cx="732" cy="355" r="3.2" fill="#04776F" stroke="none" stroke-width="0"/>
+<text x="732" y="421" font-size="19" font-weight="400" text-anchor="middle" fill="#455F6D" >0°</text>
+<text x="914" y="184" font-size="21" font-weight="700" text-anchor="middle" fill="#04776F" >B₂</text>
+<circle cx="914" cy="237" r="35" fill="none" stroke="#C1D0CF" stroke-width="2"/>
+<path d="M873 237 L956 237" fill="none" stroke="#C1D0CF" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M914 278 L914 196" fill="none" stroke="#C1D0CF" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M914 237 L938 237" fill="none" stroke="#04776F" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="949,237 937,243 937,231" fill="#04776F"/>
+<circle cx="914" cy="237" r="3.2" fill="#04776F" stroke="none" stroke-width="0"/>
+<text x="914" y="303" font-size="19" font-weight="400" text-anchor="middle" fill="#455F6D" >0°</text>
+<circle cx="914" cy="355" r="35" fill="none" stroke="#C1D0CF" stroke-width="2"/>
+<path d="M873 355 L956 355" fill="none" stroke="#C1D0CF" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M914 396 L914 314" fill="none" stroke="#C1D0CF" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M914 355 L902 334.22" fill="none" stroke="#04776F" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="896.5,324.69 907.7,332.08 897.3,338.08" fill="#04776F"/>
+<circle cx="914" cy="355" r="3.2" fill="#04776F" stroke="none" stroke-width="0"/>
+<text x="914" y="421" font-size="19" font-weight="400" text-anchor="middle" fill="#455F6D" >+120°</text>
+<text x="1096" y="184" font-size="21" font-weight="700" text-anchor="middle" fill="#04776F" >B₃</text>
+<circle cx="1096" cy="237" r="35" fill="none" stroke="#C1D0CF" stroke-width="2"/>
+<path d="M1055 237 L1138 237" fill="none" stroke="#C1D0CF" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1096 278 L1096 196" fill="none" stroke="#C1D0CF" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1096 237 L1120 237" fill="none" stroke="#04776F" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="1131,237 1119,243 1119,231" fill="#04776F"/>
+<circle cx="1096" cy="237" r="3.2" fill="#04776F" stroke="none" stroke-width="0"/>
+<text x="1096" y="303" font-size="19" font-weight="400" text-anchor="middle" fill="#455F6D" >0°</text>
+<circle cx="1096" cy="355" r="35" fill="none" stroke="#C1D0CF" stroke-width="2"/>
+<path d="M1055 355 L1138 355" fill="none" stroke="#C1D0CF" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1096 396 L1096 314" fill="none" stroke="#C1D0CF" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1096 355 L1084 375.78" fill="none" stroke="#04776F" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="1078.5,385.31 1079.3,371.92 1089.7,377.92" fill="#04776F"/>
+<circle cx="1096" cy="355" r="3.2" fill="#04776F" stroke="none" stroke-width="0"/>
+<text x="1096" y="421" font-size="19" font-weight="400" text-anchor="middle" fill="#455F6D" >−120°</text>
+<text x="603" y="245" font-size="27" font-weight="700" text-anchor="middle" fill="#172E3E" >Γ</text>
+<text x="603" y="363" font-size="27" font-weight="700" text-anchor="middle" fill="#172E3E" >K</text>
+<path d="M44 450 L1196 450" fill="none" stroke="#C1D0CF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="620" y="497" font-size="23" font-weight="400" text-anchor="middle" fill="#172E3E" >先把每一行的箭头首尾相接。若只改变第二根箭头的长度，原来的结果还能保持吗？</text>
+</g></svg>

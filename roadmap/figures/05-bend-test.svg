@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1240" height="528" viewBox="0 0 1240 528" role="img" aria-labelledby="title desc">
+<title id="title">光通过两个急弯，能说明它受拓扑保护吗？</title><desc id="desc">左侧为等长直道和两个转向六十度的弯道，两端设探测截面。右侧列出需要对比的基线和材料体系。</desc>
+<g font-family="DejaVu Sans, Arial, Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif">
+<rect x="0" y="0" width="1240" height="528" fill="#FCFBF6"/>
+<text x="44" y="59" font-size="28" font-weight="700" text-anchor="start" fill="#04776F" >05</text>
+<path d="M103 32 L103 65" fill="none" stroke="#C1D0CF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="128" y="60" font-size="32" font-weight="700" text-anchor="start" fill="#172E3E" >光通过两个急弯，能说明它受拓扑保护吗？</text>
+<text x="1198" y="59" font-size="19" font-weight="400" text-anchor="end" fill="#455F6D" >传播路径示意 · 不代表实测</text>
+<path d="M44 89 L1196 89" fill="none" stroke="#C1D0CF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="427" y="136" font-size="23" font-weight="700" text-anchor="middle" fill="#455F6D" >用等长的直段作参照</text>
+<path d="M74 208 H784" fill="none" stroke="#C0D7D3" stroke-width="28" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M74 208 H784" fill="none" stroke="#FCFBF6" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M74 208 H784" fill="none" stroke="#04776F" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M74 277 H337 L429 436.3487 H692" fill="none" stroke="#C0D7D3" stroke-width="28" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M74 277 H337 L429 436.3487 H692" fill="none" stroke="#FCFBF6" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M74 277 H337 L429 436.3487 H692" fill="none" stroke="#04776F" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M46 208 L90 208" fill="none" stroke="#C55333" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="101,208 89,214 89,202" fill="#C55333"/>
+<path d="M46 277 L90 277" fill="none" stroke="#C55333" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<polygon points="101,277 89,283 89,271" fill="#C55333"/>
+<path d="M145 183 L145 233" fill="none" stroke="#4F569D" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 4"/>
+<path d="M145 252 L145 302" fill="none" stroke="#4F569D" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 4"/>
+<path d="M712 183 L712 233" fill="none" stroke="#4F569D" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 4"/>
+<path d="M620 411.35 L620 461.35" fill="none" stroke="#4F569D" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 4"/>
+<text x="145" y="169" font-size="19" font-weight="400" text-anchor="middle" fill="#4F569D" >入射侧</text>
+<text x="712" y="169" font-size="19" font-weight="400" text-anchor="middle" fill="#4F569D" >出射侧</text>
+<text x="620" y="401" font-size="19" font-weight="400" text-anchor="middle" fill="#4F569D" >出射侧</text>
+<path d="M337 277 L426 277" fill="none" stroke="#455F6D" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 5"/>
+<path d="M394 277 A57 57 0 0 1 365.5 326.363" fill="none" stroke="#455F6D" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="416" y="323" font-size="21" font-weight="400" text-anchor="middle" fill="#455F6D" >60°</text>
+<text x="104" y="385" font-size="20" font-weight="400" text-anchor="start" fill="#455F6D" >行进方向改变 60°</text>
+<text x="104" y="416" font-size="20" font-weight="400" text-anchor="start" fill="#455F6D" >拐角内角为 120°</text>
+<path d="M822 119 L822 451" fill="none" stroke="#C1D0CF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1010" y="136" font-size="23" font-weight="700" text-anchor="middle" fill="#455F6D" >分别换成三种系统</text>
+<text x="870" y="218" font-size="20" font-weight="700" text-anchor="start" fill="#04776F" >01</text>
+<text x="922" y="218" font-size="24" font-weight="400" text-anchor="start" fill="#172E3E" >常规介质波导</text>
+<path d="M871 245 L1154 245" fill="none" stroke="#C1D0CF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="870" y="294" font-size="20" font-weight="700" text-anchor="start" fill="#04776F" >02</text>
+<text x="922" y="294" font-size="24" font-weight="400" text-anchor="start" fill="#172E3E" >旋磁型手性界面</text>
+<path d="M871 321 L1154 321" fill="none" stroke="#C1D0CF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="870" y="370" font-size="20" font-weight="700" text-anchor="start" fill="#04776F" >03</text>
+<text x="922" y="370" font-size="24" font-weight="400" text-anchor="start" fill="#172E3E" >谷锁定界面</text>
+<path d="M44 467 L1196 467" fill="none" stroke="#C1D0CF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="620" y="506" font-size="22" font-weight="400" text-anchor="middle" fill="#172E3E" >保持频率、端口和长度等条件可比。除了测透射，还要观察什么，才能区分反射与其他损耗？</text>
+</g></svg>
