@@ -23,3 +23,7 @@
 ## 2026-11-30 推导入口
 
 - [Q15、Q17 复测及 Q18—20 推导审阅](2026-11-30-complex-amplitude-dispersion.md)；[原始素材清单](2026-11-30-source-manifest.md)（六张原图均已归档，逐张 SHA-256 核验通过）。
+
+## 2026-12-13 推导入口
+
+- [三根近邻指针在 Γ 与 K 的复数相加](2026-12-13-gamma-k.md) · [本人原图](images/2026-12-13/gamma-k-three-neighbours.webp)。保留纸上记号，另附物理量辨析。

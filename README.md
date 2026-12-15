@@ -8,7 +8,9 @@
 
 ## 近期学习入口
 
-[12 月 13—18 日 · 从蜂窝晶格到光子晶体界面](roadmap/2026-12-haldane-to-photonics.md)按五个学习日和一次白板讲解安排。用同一组物理问题串联能带、两种反演、Berry 几何、陈数和界面输运。每一天先看题图，作出预测再展开推导任务。实际进度见 [STATUS.md](STATUS.md)。
+[从复振幅到拓扑波导 · 第一轮归档](topics/2026-12-topological-waveguides/README.md)收录 26 讲教案、交互图谱、学习原话、三近邻手稿、动画与计算复核。第二轮从[绳上的红点](roadmap/figures/round-2-rope-pulse.png)开始，一次只讨论一幅物理图像。实际位置见 [STATUS.md](STATUS.md)。
+
+原定的[12 月 13—18 日 · 从蜂窝晶格到光子晶体界面](roadmap/2026-12-haldane-to-photonics.md)按五个学习日和一次白板讲解安排。用同一组物理问题串联能带、两种反演、Berry 几何、陈数和界面输运。每一天先看题图，作出预测再展开推导任务。实际进度见 [STATUS.md](STATUS.md)。
 
 ## 学习主线
 
