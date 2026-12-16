@@ -1,8 +1,8 @@
 # 学习状态
 
-学习安排更新于 2026-12-15。第一轮已沿物理问题串讲至 Z 形波导，整理为 [26 讲教案与交互图谱](topics/2026-12-topological-waveguides/README.md)。[学习原话](learning-journal/2026-12-13-to-15-topological-waveguides.md)和[三近邻手稿](derivations/2026-12-13-gamma-k.md)记录实际作答。下表只更新接触范围，原有独立验收记录保留。
+学习安排更新于 2026-12-16。第一轮已沿物理问题串讲至 Z 形波导，整理为 [26 讲教案与交互图谱](topics/2026-12-topological-waveguides/README.md)。[学习原话](learning-journal/2026-12-13-to-15-topological-waveguides.md)和[三近邻手稿](derivations/2026-12-13-gamma-k.md)记录实际作答。下表只更新接触范围，原有独立验收记录保留。
 
-> **第二轮第 01 问 · [绳上的红点](roadmap/figures/round-2-rope-pulse.png)**　暂时收起公式。假设同一个鼓包保持形状向右走，左坡上的红点紧接着会怎样动？先听本人解释，等作答后再换下一幅图。
+> **第二轮 · [从绳上的红点到两列行波](roadmap/figures/round-2-phase/README.md)**　已讨论[单个鼓包](roadmap/figures/round-2-rope-pulse.png)、红蓝两点到峰的先后及钟面的时空读法。下一问只看[蓝点的两只钟](roadmap/figures/round-2-phase/04-blue-point.png)，跟踪针尖高度。暂时不引入公式。
 
 | 阶段 | 状态 | 依据 |
 | --- | --- | --- |
@@ -37,7 +37,7 @@
 
 ## 下次学习入口
 
-**第二轮的讲法**　先从一张照片说起，逐幅推进。听清楚本人跟踪的是哪个对象、依据是什么，再决定下一问。尚无本轮作答记录。每遇到长链条，先交代我们为什么还需要下一步。回到数学时，再把用到的前提、式子和直观结论一起取回。
+**第二轮的讲法**　先从一张照片说起，逐幅推进。听清楚本人跟踪的是哪个对象、依据是什么，再决定下一问。本轮在给定顺时针约定和右行波示例后，学习者已正确给出左行波的钟点排列。图解由 AI 绘制，未作无提示复测。每遇到长链条，先交代我们为什么还需要下一步。回到数学时，再把用到的前提、式子和直观结论一起取回。
 
 **接着追的总问题**　界面为什么能导波，能否反向传播又取决于什么？原定[五天路径与白板讲解计划](roadmap/2026-12-haldane-to-photonics.md)、[三近邻题图](roadmap/figures/01-three-neighbours.svg)和[物理图像参考](references/physical-picture-haldane-to-photonic-crystals.md)保留。第一轮讲稿是复述和推导的参考，后续另看独立作答。
 
