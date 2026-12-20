@@ -1,5 +1,7 @@
 # 专题索引
 
+[蜂窝晶格中的 Berry 几何 · 第一次汇报（2026-12-18）](2026-12-berry-geometry-report/README.md)：12 页图像推演、复盘、关键学习证据与源材料同步状态。
+
 [跨专题第一轮 · 从复振幅到拓扑波导](2026-12-topological-waveguides/README.md)汇集 26 讲、提问与图解，可由讲次跳到相应的交互图。
 
 按刘老师手稿相关主题建立七个拓扑专题。长期路线从[数学与波动](../foundations/00-math-wave-tools.md)和 [Griffiths 量子力学](../foundations/griffiths.md)系统开始，不设先行测试。12 月 13—18 日按[蜂窝晶格与光子晶体学习路径](../roadmap/2026-12-haldane-to-photonics.md)跨专题调用所需概念，保留各专题的独立验收要求。
