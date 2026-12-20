@@ -1,0 +1,4 @@
+# 原件含 LF、CRLF 和混合换行。提交及检出时保留 SHA-256 对应的字节。
+/source/** -text
+/SHA256SUMS.txt text eol=lf
+/archive-verification.md text eol=lf

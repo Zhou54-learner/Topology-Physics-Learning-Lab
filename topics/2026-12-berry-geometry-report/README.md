@@ -30,7 +30,15 @@
 ## 源材料同步状态
 
 <!-- SOURCE_SYNC_BEGIN -->
-本索引和阶段记录已在线归档；59 个源文件及聊天附图的完整字节归档待本地 Git 同步。原始包包含汇报复盘 Markdown/PDF、关键对话、三份手稿及订正、12 页 PPTX/PDF、全程推演图、逐页排练记录、4 个 Python 程序、3 张 CSV、12 个交互 HTML、历史记录和配图。未同步前不提供虚假的源文件链接。
+完整源文件已导入，原始相对路径与文件字节不变：
+
+- [原包交接入口](source/00_先读我.md) · [详细复盘 Markdown](source/01_汇报复盘与学习报告.md) · [10 页复盘 PDF](source/01_汇报复盘与学习报告.pdf)
+- [关键对话与反馈](source/02_关键学习记录/01_关键对话与反馈.md) · [手稿与订正](source/02_关键学习记录/02_手稿读法与订正.md) · [两段口述](source/02_关键学习记录/03_两段口述与草图对照.md)
+- [正式 12 页 PPTX](source/03_正式汇报/蜂窝晶格中的Berry几何_12页图像推演版.pptx) · [正式 PDF](source/03_正式汇报/蜂窝晶格中的Berry几何_12页图像推演版.pdf) · [全程推演图](source/03_正式汇报/全程推演图.pdf) · [讲义与公式](source/03_正式汇报/12页讲义_文字与公式.md)
+- [逐页讲述](source/04_逐页讲述/逐页口述与计算定位.md) · [复算指南](source/05_计算与数据/00_复算指南.md) · [12 个交互图](source/06_交互图/00_交互图索引.md) · [历史记录目录](source/07_历史记录/) · [报告配图](source/08_报告配图/)
+- [聊天附图](../../derivations/images/2026-12-18/berry-report-overview-chat.webp) · [归档复核记录](archive-verification.md) · [SHA-256 清单](SHA256SUMS.txt)
+
+源包是按原始文件结构保留的证据快照，不覆盖此前学习日志或原始手稿。
 <!-- SOURCE_SYNC_END -->
 
 历史入口：[第一轮学习](../2026-12-topological-waveguides/README.md)；[当前状态](../../STATUS.md)。

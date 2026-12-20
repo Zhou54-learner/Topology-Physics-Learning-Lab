@@ -27,3 +27,7 @@
 ## 2026-12-13 推导入口
 
 - [三根近邻指针在 Γ 与 K 的复数相加](2026-12-13-gamma-k.md) · [本人原图](images/2026-12-13/gamma-k-three-neighbours.webp)。保留纸上记号，另附物理量辨析。
+
+## 2026-12-18 Berry 几何汇报手稿
+
+- [三份原始手稿与订正](../topics/2026-12-berry-geometry-report/source/02_关键学习记录/02_手稿读法与订正.md) · [聊天附图](images/2026-12-18/berry-report-overview-chat.webp)。源包原始手稿保留在专题快照中，避免破坏原始引用；另附图按原图目录归档。
